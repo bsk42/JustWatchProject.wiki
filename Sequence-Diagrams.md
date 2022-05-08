@@ -3,7 +3,7 @@ This is the sequence diagrams for JustWatch
 
 ### **Messaging**: ![image](https://user-images.githubusercontent.com/92235550/167281480-7ad678c9-7b62-4e02-bc02-1a08837abbbb.png)
 
-Friends / Groups:
+### Friends / Groups:
 
 <img width="446" alt="Screenshot 2022-03-13 at 4 01 55 PM" src="https://user-images.githubusercontent.com/99139788/167281516-22a1fe01-562f-414a-a7c2-5cd153417e4a.png">
 
