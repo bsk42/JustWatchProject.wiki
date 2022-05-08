@@ -1,4 +1,4 @@
-This is the User Stories for JustWatch
+The are the User Flow Diagrams for JustWatch
 
 ### **Login/Register:**
 
